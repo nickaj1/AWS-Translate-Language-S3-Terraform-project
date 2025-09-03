@@ -1,0 +1,28 @@
+# Ignore Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.env
+.env
+
+# Ignore Terraform state and crash logs
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+
+# Ignore Lambda deployment packages
+lambda/*.zip
+
+# Ignore AWS credentials
+.aws/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS/Editor files
+.DS_Store
+Thumbs.db
+
+# Ignore sample response files (optional)
+sample_data/sample_response.json
